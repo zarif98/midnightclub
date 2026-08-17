@@ -1,5 +1,5 @@
 # Midnight Club: Los Angeles — Static Recompilation
-Hey y'all I'm not really working on this anymore, but this repo is: https://github.com/mzzvxm/larecomp
+Hey y'all, I'm not really working on this anymore, but this guy is and his repo is: https://github.com/mzzvxm/larecomp
 ![Demo](assets/demo.gif)
 
 A static recompilation of **Midnight Club: Los Angeles (Complete Edition)** for Xbox 360, targeting Windows x86-64. Built with the [rexGlu SDK](https://github.com/rexglue/rexglue) as a compilers class project.
